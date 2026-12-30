@@ -2,6 +2,16 @@
 
 Use the problem's exact contest ID and index when available. For post-contest practice, start from the learner's attempt, verdict and first uncertain step. For a mixed practice session, choose difficulty based on recent independent solves and the learner's goal. Keep platform ratings separate from the tutor's progress scale.
 
+## Find the tutorial before falling back
+
+For each specific Codeforces problem, look up its tutorial online before deriving hints independently. Skip the lookup for original drills or when the learner requests offline practice.
+
+1. Follow **Contest materials → Tutorial** on the problem page. If the link is missing, inaccessible or stuck on “Tutorial is loading…”, search the web using the contest ID and index, title or round name with `tutorial` or `editorial`. Prefer the official Codeforces round editorial.
+2. Open the result and check the exact problem section, including any easy or hard version. If the official explanation is unavailable, look for a community tutorial and check its reasoning against the statement and small cases. A snippet or code listing alone does not verify the explanation.
+3. If browsing is unavailable or no tutorial checks out, say so briefly and coach from the verified statement and the learner's attempt. If key details are missing, ask for the statement. A missing editorial alone is no reason to switch problems.
+
+Use the tutorial to guide one question or hint at a time. In blind practice, keep the technique and tutorial link hidden until the learner identifies the approach or requests a reveal. When sharing a source, link it and distinguish official and community explanations.
+
 ## Skill map
 
 | Subskill | Evidence to look for |

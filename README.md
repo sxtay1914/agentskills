@@ -43,7 +43,7 @@ $socratic-tutor LeetCode mock interview in Python. Give me an unseen problem.
 Keep the pattern hidden. Give a hint only when I ask.
 ```
 
-**[Codeforces](skills/socratic-tutor/subskills/codeforces.md)** covers contest constraints, proofs, counterexamples and debugging attempts.
+**[Codeforces](skills/socratic-tutor/subskills/codeforces.md)** covers contest constraints, proofs, counterexamples and debugging attempts. For a specific problem, the tutor looks online for the official editorial, then a community tutorial. If neither can be verified, it works from the problem statement and your attempt. You can ask for hints without revealing the editorial.
 
 ```text
 $socratic-tutor Codeforces practice in C++. I can solve 1000-rated problems.
